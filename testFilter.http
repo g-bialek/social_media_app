@@ -1,0 +1,15 @@
+### get metadata
+
+GET http://localhost:3000/api/filters/metadata/1685093486152 HTTP/1.1
+
+
+### use filters
+
+PATCH http://localhost:3000/api/filters HTTP/1.1
+content-type: application/json
+
+{
+  "id": "1685096159351",
+  "name": "tint",
+  "color": "blue"
+}
